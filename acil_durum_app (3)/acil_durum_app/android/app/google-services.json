@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "321009670056",
+    "project_id": "acil-durum-app-jl039f",
+    "storage_bucket": "acil-durum-app-jl039f.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:321009670056:android:86bb0e2713097e7736af9d",
+        "android_client_info": {
+          "package_name": "com.mycompany.acildurumapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAWd6DGj20Nhy8TYqBB_RWBkoicaFhnGMQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:321009670056:android:84608d9c24e68f0836af9d",
+        "android_client_info": {
+          "package_name": "com.project.acildurumapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAWd6DGj20Nhy8TYqBB_RWBkoicaFhnGMQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
